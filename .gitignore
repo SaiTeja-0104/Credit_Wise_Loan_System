@@ -1,0 +1,36 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.swp
+
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+build/
+
+# Environment variables
+.env
+
+# Byte-compiled files
+__pycache__/
+*.pyc
+
+# Virtual environments
+venv/
+.env/
+
+# Build artifacts
+*.egg-info/
+
+#exclude csv files
+*.csv
+*.xlsx
+*.ipynb_checkpoints/
